@@ -1,1 +1,1 @@
-Welcome to the GameTemplate wiki!
+Flower Power
