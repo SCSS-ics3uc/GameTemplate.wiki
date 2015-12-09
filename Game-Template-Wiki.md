@@ -1,1 +1,0 @@
-[Flower Power](https://github.com/SCSS-ics3uc/GameTemplate/wiki/Flower-Power)
